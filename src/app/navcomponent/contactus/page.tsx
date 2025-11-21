@@ -20,6 +20,12 @@ export default function Contact() {
 
   const handleSubmit = async (e: any) => {
     e.preventDefault();
+    const { full_name, email, phone_number, service_interest, message } = formData;
+  
+  if (!full_name || !email || !phone_number || !service_interest || !message) {
+    alert("⚠️ Please fill all required fields.");
+    return;
+  }
     setLoading(true);
 
     try {
@@ -80,7 +86,7 @@ export default function Contact() {
               <Mail className="text-emerald-400 w-8 h-8" />
               <div>
                 <p className="text-sm text-slate-400">Email</p>
-                <p className="font-semibold">contact@aquasolutions.com</p>
+                <p className="font-semibold">mueez@scaleorbits.com</p>
               </div>
             </div>
 
@@ -96,7 +102,7 @@ export default function Contact() {
               <MapPin className="text-emerald-400 w-8 h-8" />
               <div>
                 <p className="text-sm text-slate-400">Location</p>
-                <p className="font-semibold">Your City, Country</p>
+                <p className="font-semibold">E10 6AL London, UK</p>
               </div>
             </div>
           </div>
@@ -141,7 +147,7 @@ export default function Contact() {
             <input
               type="text"
               name="service_interest"
-              placeholder="Service of Interest (optional)"
+              placeholder="Service of Interest"
               value={formData.service_interest}
               onChange={handleChange}
               className="w-full px-4 py-4 text-lg bg-slate-800/50 border border-slate-700 rounded-xl focus:outline-none focus:border-emerald-500 focus:ring-2 focus:ring-emerald-600/30 transition-all"

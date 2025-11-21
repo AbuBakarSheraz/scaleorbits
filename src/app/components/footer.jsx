@@ -27,7 +27,7 @@ export default function Footer() {
             <div className="space-y-4">
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-emerald-400" />
-                <span className="text-slate-300">info@scaleorbits.com</span>
+                <span className="text-slate-300">mueez@scaleorbits.com</span>
               </div>
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-emerald-400" />
@@ -35,7 +35,7 @@ export default function Footer() {
               </div>
               <div className="flex items-center space-x-3">
                 <MapPin className="w-5 h-5 text-emerald-400" />
-                <span className="text-slate-300">Your City, Country</span>
+                <span className="text-slate-300">E10 6AL London, UK</span>
               </div>
             </div>
           </div>
