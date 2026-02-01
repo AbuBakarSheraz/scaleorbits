@@ -29,14 +29,14 @@ export default function Footer() {
                 <Mail className="w-5 h-5 text-emerald-400" />
                 <span className="text-slate-300">mueez@scaleorbits.com</span>
               </div>
-              <div className="flex items-center space-x-3">
+              {/* <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-emerald-400" />
                 <span className="text-slate-300">+1 (555) 123-4567</span>
-              </div>
-              <div className="flex items-center space-x-3">
+              </div> */}
+              {/* <div className="flex items-center space-x-3">
                 <MapPin className="w-5 h-5 text-emerald-400" />
                 <span className="text-slate-300">E10 6AL London, UK</span>
-              </div>
+              </div> */}
             </div>
           </div>
 
@@ -65,19 +65,19 @@ export default function Footer() {
 
         {/* Bottom Section */}
         <div className="border-t border-slate-800 pt-6 text-center text-slate-400 text-sm">
-          © 2020 ScaleOrbits. All rights reserved.
+          © 2026 ScaleOrbits. All rights reserved.
         </div>
       </div>
 
       {/* WhatsApp Floating Button */}
-      <a
+      {/* <a
         href="https://wa.me/15551234567"
         target="_blank"
         rel="noopener noreferrer"
       className="fixed bottom-6 right-6 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-lg shadow-emerald-500/30 transition-transform transform hover:scale-110"
       >
            <img src="/whatsapp.svg" alt="WhatsApp" className="w-9 h-9" />
-      </a>
+      </a> */}
     </footer>
   );
 }

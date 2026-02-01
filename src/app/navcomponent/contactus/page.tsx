@@ -91,19 +91,19 @@ export default function Contact() {
             </div>
 
             <div className="flex items-center gap-4">
-              <Phone className="text-emerald-400 w-8 h-8" />
-              <div>
+              {/* <Phone className="text-emerald-400 w-8 h-8" /> */}
+              {/* <div>
                 <p className="text-sm text-slate-400">Phone</p>
                 <p className="font-semibold">+1 (555) 123-4567</p>
-              </div>
+              </div> */}
             </div>
 
             <div className="flex items-center gap-4">
-              <MapPin className="text-emerald-400 w-8 h-8" />
+              {/* <MapPin className="text-emerald-400 w-8 h-8" />
               <div>
                 <p className="text-sm text-slate-400">Location</p>
                 <p className="font-semibold">E10 6AL London, UK</p>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
